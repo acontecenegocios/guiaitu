@@ -6,44 +6,104 @@
 <meta name="theme-color" content="#c9272c">
 <meta name="description" content="Encontre empresas, comércios e profissionais em todo o Brasil. Pesquise por serviço, categoria ou cidade no Acontece Negócios.">
 <meta name="robots" content="index,follow">
-<link rel="canonical" href="https://www.acontecenegocios.com.br/nacional/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./styles.css">
-<title>Acontece Negócios — Empresas de todo o Brasil</title>
+<title>Acontece Negócios — Encontre negócios perto de você</title>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="header">
-  <div class="wrap nav">
-    <a class="brand" href="./" aria-label="Acontece Negócios, início"><span class="brand-icon">A</span><span>Acontece<span class="brand-light">Negócios</span></span></a>
-    <nav aria-label="Navegação principal"><a href="#como-funciona">Como funciona</a><a href="#cidades">Cidades</a><a href="#anunciar">Para empresas</a></nav>
-    <a class="nav-cta" href="#anunciar">Anuncie por R$ 129,90/ano <span>↗</span></a>
-  </div>
+ <div class="wrap nav">
+  <a class="brand" href="./" aria-label="Acontece Negócios, início"><span class="brand-icon">A</span><span>Acontece<span class="brand-light">Negócios</span></span></a>
+  <nav aria-label="Navegação principal"><a href="#categorias">Categorias</a><a href="#cidades">Cidades</a><a href="#como-funciona">Como funciona</a></nav>
+  <a class="nav-cta" href="#anunciar">Anuncie sua empresa <span>↗</span></a>
+ </div>
 </header>
 <main id="conteudo">
 <section class="hero">
- <div class="wrap hero-grid">
+ <div class="hero-photo" role="img" aria-label="Comerciante atendendo clientes em seu estabelecimento"></div>
+ <div class="hero-shade"></div>
+ <div class="wrap hero-inner">
   <div class="hero-copy">
-   <div class="eyebrow"><span class="pulse"></span> UM BRASIL DE POSSIBILIDADES</div>
-   <h1>O que você procura,<br><em>está mais perto.</em></h1>
-   <p class="hero-lead">Encontre empresas, profissionais e serviços em cidades de todo o Brasil. Pesquise. Compare. Fale direto com quem resolve.</p>
+   <div class="eyebrow hero-eyebrow"><span class="pulse"></span> O GUIA DE NEGÓCIOS DO BRASIL</div>
+   <h1>Tem um negócio<br>que resolve? <em>Tá aqui.</em></h1>
+   <p class="hero-lead">Descubra empresas, profissionais e serviços perto de você. Encontre o que precisa e fale direto com quem faz acontecer.</p>
    <form class="search" id="searchForm" role="search">
-    <label class="sr-only" for="term">O que você procura?</label><span class="search-icon">⌕</span><input id="term" name="term" placeholder="Ex.: encanador, contabilidade, restaurante" autocomplete="off">
-    <label class="sr-only" for="city">Cidade ou estado</label><span class="pin">⌖</span><input id="city" name="city" placeholder="Cidade ou estado" autocomplete="address-level2">
+    <label class="sr-only" for="term">O que você procura?</label><span class="search-icon">⌕</span><input id="term" name="term" placeholder="O que você está procurando?" autocomplete="off">
+    <label class="sr-only" for="city">Cidade ou estado</label><span class="pin">⌖</span><input id="city" name="city" placeholder="Sua cidade" autocomplete="address-level2">
     <button type="submit">Buscar <span>→</span></button>
    </form>
-   <div class="popular"><span>Buscas populares</span><button data-term="Contabilidade">Contabilidade</button><button data-term="Assistência técnica">Assistência técnica</button><button data-term="Restaurantes">Restaurantes</button></div>
+   <div class="popular"><span>Experimente:</span><button data-term="Restaurantes">Restaurantes</button><button data-term="Salão de beleza">Beleza</button><button data-term="Eletricista">Eletricista</button></div>
   </div>
-  <div class="hero-art" aria-label="Ilustração de busca de empresas"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="art-card main-card"><div class="art-top"><span class="mini-logo">A</span><span class="live">BUSCA LOCAL</span></div><div class="art-title">Negócios que<br>movem o Brasil.</div><div class="art-lines"><i></i><i></i><i></i></div><div class="art-bottom"><span>● Empresas</span><span>● Profissionais</span></div></div><div class="float-tag tag-one">✦ Perto de você</div><div class="float-tag tag-two">Brasil inteiro <b>↗</b></div><div class="art-dot dot-one"></div><div class="art-dot dot-two"></div></div>
+  <div class="hero-note"><span class="note-mark">A</span><div><b>O comércio local merece destaque.</b><small>Uma vitrine para quem empreende em todo o Brasil.</small></div></div>
+ </div>
+ <div class="hero-bottom"><div class="wrap hero-bottom-inner"><span>BUSCA GRATUITA</span><i></i><span>EMPRESAS LOCAIS</span><i></i><span>CONTATO DIRETO</span></div></div>
+</section>
+
+<section class="category-section section" id="categorias">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow red">EXPLORE POR CATEGORIA</div><h2>O que você precisa encontrar?</h2></div><p>De serviços do dia a dia a lugares para conhecer. Descubra negócios de diferentes segmentos.</p></div>
+  <div class="category-grid">
+   <a class="category-card category-food" href="#resultados" data-term="Restaurantes e alimentação"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=82" alt="Interior acolhedor de restaurante" loading="lazy" decoding="async"><span class="category-overlay"></span><span class="category-content"><small>COMER BEM</small><b>Alimentação</b><span>Restaurantes, cafés e padarias <i>↗</i></span></span></a>
+   <a class="category-card" href="#resultados" data-term="Beleza e estética"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=700&q=82" alt="Ambiente de salão de beleza" loading="lazy" decoding="async"><span class="category-overlay"></span><span class="category-content"><small>SE CUIDAR</small><b>Beleza</b><span>Salões, barbearias e estética <i>↗</i></span></span></a>
+   <a class="category-card" href="#resultados" data-term="Saúde e bem-estar"><img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=700&q=82" alt="Profissional de saúde em ambiente clínico" loading="lazy" decoding="async"><span class="category-overlay"></span><span class="category-content"><small>BEM-ESTAR</small><b>Saúde</b><span>Clínicas e especialistas <i>↗</i></span></span></a>
+   <a class="category-card" href="#resultados" data-term="Lojas e comércio"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=82" alt="Loja de roupas organizada" loading="lazy" decoding="async"><span class="category-overlay"></span><span class="category-content"><small>COMPRAR</small><b>Lojas</b><span>Comércio e mercados <i>↗</i></span></span></a>
+   <a class="category-card" href="#resultados" data-term="Serviços para casa"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=700&q=82" alt="Profissional realizando serviço em uma casa" loading="lazy" decoding="async"><span class="category-overlay"></span><span class="category-content"><small>RESOLVER</small><b>Serviços</b><span>Reparos e profissionais <i>↗</i></span></span></a>
+   <a class="category-card" href="#resultados" data-term="Pets"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=700&q=82" alt="Cães brincando ao ar livre" loading="lazy" decoding="async"><span class="category-overlay"></span><span class="category-content"><small>AMOR ANIMAL</small><b>Pets</b><span>Pet shops e cuidados <i>↗</i></span></span></a>
+  </div>
  </div>
 </section>
-<section class="trust-strip"><div class="wrap trust-inner"><span>Uma vitrine digital para o comércio brasileiro</span><b>26 estados + DF</b><b>Busca por cidade e categoria</b><b>Contato direto com a empresa</b></div></section>
-<section class="section" id="como-funciona"><div class="wrap"><div class="section-head"><div><div class="eyebrow red">SIMPLES PARA TODO MUNDO</div><h2>Encontre. Conheça. Conecte.</h2></div><p>Uma experiência direta para aproximar pessoas e negócios, sem complicação.</p></div><div class="steps"><article><span class="step-no">01</span><div class="step-icon">⌕</div><h3>Pesquise o que precisa</h3><p>Digite um serviço, produto, empresa ou categoria.</p></article><article><span class="step-no">02</span><div class="step-icon">⌖</div><h3>Escolha sua região</h3><p>Encontre opções na sua cidade ou em qualquer lugar do país.</p></article><article><span class="step-no">03</span><div class="step-icon">↗</div><h3>Fale direto com o negócio</h3><p>Acesse telefone, WhatsApp, site e outras informações públicas.</p></article></div></div></section>
-<section class="city-section" id="cidades"><div class="wrap"><div class="section-head"><div><div class="eyebrow red">PRESENÇA NACIONAL</div><h2>De norte a sul, o Brasil acontece.</h2></div><p>Comece explorando algumas das principais cidades. A cobertura será ampliada com empresas reais cadastradas.</p></div><div class="city-grid" id="cityGrid"><a href="#buscar" data-city="São Paulo, SP"><b>São Paulo</b><span>SP ↗</span></a><a href="#buscar" data-city="Rio de Janeiro, RJ"><b>Rio de Janeiro</b><span>RJ ↗</span></a><a href="#buscar" data-city="Belo Horizonte, MG"><b>Belo Horizonte</b><span>MG ↗</span></a><a href="#buscar" data-city="Curitiba, PR"><b>Curitiba</b><span>PR ↗</span></a><a href="#buscar" data-city="Salvador, BA"><b>Salvador</b><span>BA ↗</span></a><a href="#buscar" data-city="Recife, PE"><b>Recife</b><span>PE ↗</span></a><a href="#buscar" data-city="Fortaleza, CE"><b>Fortaleza</b><span>CE ↗</span></a><a href="#buscar" data-city="Porto Alegre, RS"><b>Porto Alegre</b><span>RS ↗</span></a></div><p class="city-note">A busca nacional está preparada para receber o catálogo completo de municípios do IBGE. As páginas locais serão indexadas quando tiverem conteúdo útil e empresas cadastradas.</p></div></section>
-<section class="ad-section" id="anunciar"><div class="wrap ad-panel"><div class="ad-copy"><div class="eyebrow light">PARA QUEM FAZ A ECONOMIA ACONTECER</div><h2>Sua empresa merece<br>ser encontrada.</h2><p>Crie uma página profissional no Acontece Negócios e apresente seu negócio a quem está procurando produtos e serviços.</p><ul><li>Perfil público com informações da empresa</li><li>Contato direto por telefone e WhatsApp</li><li>Presença organizada por cidade e categoria</li><li>Um único preço, sem mensalidade</li></ul></div><div class="price-card"><span class="price-label">PLANO ANUAL</span><div class="price">R$ 129<small>,90</small></div><span class="per-year">por 12 meses</span><div class="price-divider"></div><p>Seu negócio online por um ano inteiro.</p><a class="price-button" href="mailto:anuncie@acontecenegocios.com.br?subject=Quero%20anunciar%20minha%20empresa">Quero anunciar <span>→</span></a><small class="price-foot">Pagamento online será ativado após integração e homologação do checkout.</small></div></div></section>
-<section class="section faq"><div class="wrap faq-grid"><div><div class="eyebrow red">DÚVIDAS FREQUENTES</div><h2>Transparência<br>desde o começo.</h2></div><div class="faq-list"><details><summary>O Acontece Negócios atende empresas de qualquer cidade?</summary><p>Sim. A proposta é atender empresas de todos os estados e municípios brasileiros. A disponibilidade de resultados depende dos negócios cadastrados em cada região.</p></details><details><summary>Quanto custa anunciar?</summary><p>O plano anunciado nesta versão é de R$ 129,90 por 12 meses, sujeito à confirmação das condições comerciais antes da abertura das vendas.</p></details><details><summary>O anúncio garante primeira posição no Google?</summary><p>Não. O site será desenvolvido com boas práticas técnicas de SEO, mas posições e volume de visitas dependem de concorrência, qualidade do conteúdo e fatores externos.</p></details><details><summary>Quando meu anúncio será publicado?</summary><p>Após cadastro, validação das informações e confirmação do pagamento, conforme as regras de publicação da plataforma.</p></details></div></div></section>
+
+<section class="editorial-section">
+ <div class="wrap editorial-grid">
+  <div class="editorial-image"><img src="https://images.unsplash.com/photo-1556742393-d75f468bfcb0?auto=format&fit=crop&w=1100&q=85" alt="Pequeno empreendedor atendendo no balcão de sua loja" loading="lazy" decoding="async"><div class="image-stamp"><b>Feito</b><span>por quem<br>empreende</span></div></div>
+  <div class="editorial-copy"><div class="eyebrow red">VALORIZANDO QUEM FAZ ACONTECER</div><h2>Por trás de cada negócio, tem uma história.</h2><p>O Acontece Negócios aproxima quem procura de quem oferece. Uma plataforma para dar visibilidade a empresas, profissionais e empreendedores de todos os tamanhos.</p><a href="#anunciar" class="text-link">Coloque sua empresa em destaque <span>→</span></a><div class="editorial-points"><span><b>01</b> Encontre serviços e produtos</span><span><b>02</b> Explore empresas por cidade</span><span><b>03</b> Entre em contato diretamente</span></div></div>
+ </div>
+</section>
+
+<section class="city-section" id="cidades">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow red">POR TODO O PAÍS</div><h2>Encontre negócios na sua cidade.</h2></div><p>Explore algumas das principais cidades brasileiras. Novas regiões e empresas serão adicionadas à medida que o catálogo crescer.</p></div>
+  <div class="city-grid" id="cityGrid">
+   <a href="#buscar" data-city="São Paulo, SP"><span class="city-photo" style="background-image:url('https://images.unsplash.com/photo-1543059080-f9b1272213d5?auto=format&fit=crop&w=500&q=75')"></span><b>São Paulo</b><small>SP ↗</small></a>
+   <a href="#buscar" data-city="Rio de Janeiro, RJ"><span class="city-photo" style="background-image:url('https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=500&q=75')"></span><b>Rio de Janeiro</b><small>RJ ↗</small></a>
+   <a href="#buscar" data-city="Belo Horizonte, MG"><span class="city-photo" style="background-image:url('https://images.unsplash.com/photo-1598908314732-07113901949e?auto=format&fit=crop&w=500&q=75')"></span><b>Belo Horizonte</b><small>MG ↗</small></a>
+   <a href="#buscar" data-city="Curitiba, PR"><span class="city-photo" style="background-image:url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=500&q=75')"></span><b>Curitiba</b><small>PR ↗</small></a>
+   <a href="#buscar" data-city="Salvador, BA"><span class="city-photo" style="background-image:url('https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=500&q=75')"></span><b>Salvador</b><small>BA ↗</small></a>
+   <a href="#buscar" data-city="Recife, PE"><span class="city-photo" style="background-image:url('https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=500&q=75')"></span><b>Recife</b><small>PE ↗</small></a>
+   <a href="#buscar" data-city="Fortaleza, CE"><span class="city-photo" style="background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=500&q=75')"></span><b>Fortaleza</b><small>CE ↗</small></a>
+   <a href="#buscar" data-city="Porto Alegre, RS"><span class="city-photo" style="background-image:url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=500&q=75')"></span><b>Porto Alegre</b><small>RS ↗</small></a>
+  </div>
+  <p class="city-note">As imagens são ilustrativas. A busca nacional ainda não possui catálogo de empresas publicado.</p>
+ </div>
+</section>
+
+<section class="how-section section" id="como-funciona">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow red">SIMPLES PARA TODO MUNDO</div><h2>Do que você precisa a quem pode ajudar.</h2></div><p>Uma experiência direta para aproximar pessoas e negócios, sem complicação.</p></div>
+  <div class="steps"><article><span class="step-no">01</span><div class="step-icon">⌕</div><h3>Pesquise o que precisa</h3><p>Digite um serviço, produto, empresa ou categoria.</p></article><article><span class="step-no">02</span><div class="step-icon">⌖</div><h3>Escolha sua região</h3><p>Encontre opções na sua cidade ou em qualquer lugar do país.</p></article><article><span class="step-no">03</span><div class="step-icon">↗</div><h3>Fale direto com o negócio</h3><p>Acesse telefone, WhatsApp, site e outras informações públicas.</p></article></div>
+ </div>
+</section>
+
+<section class="ad-section" id="anunciar">
+ <div class="wrap ad-panel">
+  <div class="ad-visual"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=85" alt="Pequenos empresários reunidos planejando o crescimento do negócio" loading="lazy" decoding="async"><div class="ad-visual-caption"><span>SEU NEGÓCIO</span><b>também merece<br>ser descoberto.</b></div></div>
+  <div class="ad-copy"><div class="eyebrow light">PARA QUEM FAZ A ECONOMIA ACONTECER</div><h2>Sua empresa merece ser encontrada.</h2><p>Apresente seu negócio a quem está procurando produtos e serviços. Tenha um espaço profissional no guia nacional.</p><ul><li>Perfil público com informações da empresa</li><li>Contato direto por telefone e WhatsApp</li><li>Presença organizada por cidade e categoria</li><li>Um único preço, sem mensalidade</li></ul>
+   <div class="price-card"><span class="price-label">PLANO ANUAL</span><div class="price">R$ 129<small>,90</small></div><span class="per-year">por 12 meses</span><a class="price-button" href="mailto:anuncie@acontecenegocios.com.br?subject=Quero%20anunciar%20minha%20empresa">Quero anunciar <span>→</span></a><small class="price-foot">Pagamento online será ativado após integração e homologação do checkout.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="section faq"><div class="wrap faq-grid"><div><div class="eyebrow red">DÚVIDAS FREQUENTES</div><h2>Transparência desde o começo.</h2></div><div class="faq-list">
+ <details><summary>O Acontece Negócios atende empresas de qualquer cidade?</summary><p>Sim. A proposta é atender empresas de todos os estados e municípios brasileiros. A disponibilidade de resultados depende dos negócios cadastrados em cada região.</p></details>
+ <details><summary>Quanto custa anunciar?</summary><p>O plano anunciado nesta versão é de R$ 129,90 por 12 meses, sujeito à confirmação das condições comerciais antes da abertura das vendas.</p></details>
+ <details><summary>O anúncio garante primeira posição no Google?</summary><p>Não. O site será desenvolvido com boas práticas técnicas de SEO, mas posições e volume de visitas dependem de concorrência, qualidade do conteúdo e fatores externos.</p></details>
+ <details><summary>Quando meu anúncio será publicado?</summary><p>Após cadastro, validação das informações e confirmação do pagamento, conforme as regras de publicação da plataforma.</p></details>
+</div></div></section>
+
 <section class="results" id="resultados" hidden><div class="wrap"><div class="results-head"><div><div class="eyebrow red">RESULTADOS DA BUSCA</div><h2 id="resultTitle">Empresas encontradas</h2></div><button id="clearSearch" class="clear">Limpar busca ×</button></div><p class="empty">Estamos preparando o catálogo nacional. Ainda não há empresas publicadas para esta busca. <a href="#anunciar">Sua empresa pode ser uma das primeiras.</a></p></div></section>
 </main>
 <footer><div class="wrap footer-inner"><a class="brand footer-brand" href="./"><span class="brand-icon">A</span><span>Acontece<span class="brand-light">Negócios</span></span></a><p>Conectando pessoas aos negócios do Brasil.</p><div><a href="mailto:contato@acontecenegocios.com.br">Contato</a><a href="#anunciar">Anuncie</a><a href="#como-funciona">Como funciona</a></div><small>© <span id="year"></span> Acontece Negócios. Todos os direitos reservados.</small></div></footer>
